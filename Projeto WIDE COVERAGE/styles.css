@@ -7,6 +7,7 @@
 
 .header-initial {
     margin: 47px 0 0 42px;
+    position:static;
 
 }
 
@@ -84,4 +85,96 @@ p {
     background: transparent;
 
 
+}
+
+@media screen and (max-width: 880px){
+
+    .link-menu {
+        display: none;
+    }
+    .header-initial{
+        margin-top: 25px;
+        margin-left: 480px;
+        position: relative;
+      
+       
+    }
+
+
+    .button-header{
+        width: 91px;
+        height: 31px;
+        margin-right: 177px;
+    }
+
+   
+    .conteudo{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    
+    img {
+        display: block;
+        width: 312px;
+        height: 288px;
+        margin-left: 225px;
+        margin-top: 60px;
+        order: 2;
+       
+    }
+
+    .conteudo-escrito{
+        order: 1;
+        margin-left: 314px;
+        margin-top: 80px;
+    }
+
+    h1{
+
+        font-weight: 700;
+        font-size: 30px;
+        line-height: 30px;
+        letter-spacing: 0.6px;
+        text-align: center;
+        width: 278px;
+        height: 60px;
+        margin-right: 76px;
+        margin-top: 47px;
+        margin-bottom: 30px;
+        order: 1;
+
+
+    }
+
+    p{
+        
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 33px;
+        letter-spacing: 0.5px;
+        text-align: center;
+        width: 304px;
+        height: 165px;
+        margin-right: 18px;
+        margin-top: 30px;
+        margin-bottom: 20px;
+
+    }
+
+    .button-final{
+        width: 112px;
+        height: 27px;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 1px;
+        margin-left: 90px;
+        margin-bottom: 35px;
+
+    }
+
+   
 }
